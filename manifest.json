@@ -1,0 +1,11 @@
+{
+  "name": "mcp-for-i-skills",
+  "version": "0.1.0",
+  "skills": [
+    {
+      "id": "ibmi-mcp-operations",
+      "path": "ibmi-mcp-operations",
+      "description": "IBM i workflows for connect, compile, diagnostics, deploy and procedure calls"
+    }
+  ]
+}
